@@ -1,0 +1,52 @@
+{
+  "module": "02_bernoulli_and_acle_mc_simulator",
+  "pohang_bernoulli_20k": {
+    "n_trials": 20000,
+    "pohang_total_npxg": 2.22,
+    "sipg_total_npxg": 0.72,
+    "pohang_win_pct": 75.07,
+    "draw_pct": 17.01,
+    "sipg_win_pct": 7.92,
+    "pohang_3plus_goals_pct": 38.61,
+    "in_sample_shot_brier_score": 0.0789,
+    "top_exact_scorelines_pct": {
+      "2-0": 14.72,
+      "2-1": 11.74,
+      "3-0": 10.71,
+      "1-0": 10.6,
+      "3-1": 9.04,
+      "1-1": 8.91
+    }
+  },
+  "acle_monte_carlo_50k": {
+    "n_trials": 50000,
+    "sipg_top8_qual_pct": 94.42,
+    "sipg_top4_seeded_pct": 11.8,
+    "qual_1W1L_13pts_pct": 99.73,
+    "qual_2D_12pts_pct": 97.7,
+    "qual_2L_10pts_pct": 36.46,
+    "r16_draw_assumption": "Uniform seeded draw: Ranks 1-4 paired uniformly at random against Ranks 5-8.",
+    "r16_seeded_draw_opponent_pct": {
+      "Kashima Antlers": 21.6,
+      "Vissel Kobe": 21.45,
+      "Kashiwa Reysol": 20.39,
+      "Johor Darul Ta'zim": 14.11,
+      "Gamba Osaka": 11.87,
+      "Kyoto Sanga": 5.1,
+      "Jeonbuk Motors": 3.1,
+      "Beijing Guoan": 1.25,
+      "Daejeon Citizen": 0.51,
+      "Cong An Ha Noi": 0.46,
+      "Buriram United": 0.1,
+      "Ratchaburi FC": 0.04,
+      "Pohang Steelers": 0.0
+    },
+    "r16_seeded_draw_sum_pct": 99.98
+  },
+  "limitations": [
+    "Shot-level npxG inputs are event-matched reconstructions calibrated to published totals, not raw optical (x, y) coordinates.",
+    "shot_brier_score (0.0789) is an in-sample metric evaluated on the same 22 reconstructed shots.",
+    "Non-homogeneous Bernoulli assumes conditional shot independence given npxG (ignores rebound clustering).",
+    "Poisson-Elo ACLE simulator uses static pre-winter Elo ratings and fixed 65-pt home advantage; winter transfers/injuries shift true lambdas."
+  ]
+}

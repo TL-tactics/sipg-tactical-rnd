@@ -1,0 +1,65 @@
+{
+  "module": "01_possession_regime_elasticity",
+  "acle_regime_le55": {
+    "n_matches": 3,
+    "pts": 9,
+    "max_pts": 9,
+    "avg_poss_pct": 51.67,
+    "total_passes": 1480,
+    "total_box_touches": 67,
+    "passes_per_box_touch": 22.09,
+    "total_goals": 13,
+    "passes_per_goal": 113.85,
+    "total_big_chances": 13,
+    "avg_sterility_delta_pp": -2.77
+  },
+  "acle_regime_ge60": {
+    "n_matches": 3,
+    "pts": 1,
+    "max_pts": 9,
+    "avg_poss_pct": 63.0,
+    "total_passes": 1654,
+    "total_box_touches": 60,
+    "passes_per_box_touch": 27.57,
+    "total_goals": 4,
+    "passes_per_goal": 413.5,
+    "total_big_chances": 6,
+    "avg_sterility_delta_pp": 16.1
+  },
+  "korean_midblock_sterility_delta_pp": {
+    "daejeon_md2": 18.6,
+    "pohang_md6": 18.3
+  },
+  "validation_all_9_matches": {
+    "n_samples": 9,
+    "in_sample_slope_xg100p_per_pp": -0.0179,
+    "in_sample_intercept": 0.4237,
+    "in_sample_r2": 0.7595,
+    "loocv_rmse_xg100p": 0.1637,
+    "loocv_mae_xg100p": 0.1434,
+    "bootstrap_95ci_slope": [
+      -0.0236,
+      -0.0072
+    ],
+    "n_bootstrap_valid": 2000
+  },
+  "validation_acle_6_matches": {
+    "n_samples": 6,
+    "in_sample_slope_xg100p_per_pp": -0.0096,
+    "in_sample_intercept": 0.35,
+    "in_sample_r2": 0.3753,
+    "loocv_rmse_xg100p": 0.174,
+    "loocv_mae_xg100p": 0.1623,
+    "bootstrap_95ci_slope": [
+      -0.026,
+      0.006
+    ],
+    "n_bootstrap_valid": 2000
+  },
+  "limitations": [
+    "n=9 in-sample R^2 (0.7595) is heavily leveraged by two domestic CFA Cup blowouts (Guoan 3.90 xG, Suzhou 3.84 xG).",
+    "Restricted to n=6 ACLE matches, R^2 drops to 0.3753 and the bootstrap 95% CI [-0.0260, +0.0060] crosses zero.",
+    "Opponent defensive block height (5-4-1 mid-block vs open transition) confounds raw possession percentage.",
+    "Yuxi altitude (1650m) suppresses second-half sprint recovery independently of possession."
+  ]
+}

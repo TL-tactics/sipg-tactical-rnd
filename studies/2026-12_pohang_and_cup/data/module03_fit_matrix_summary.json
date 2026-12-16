@@ -1,0 +1,154 @@
+{
+  "module": "03_muscat_3421_fit_matrix",
+  "input_provenance": "Analyst-scored rubric baselines (0-100) anchored to 2026 season percentiles and match roles (not raw Opta composite feeds).",
+  "collinearity_note": "prog_pass_score, open_hip_build, and half_space_carry share ball-progression variance and are not statistically orthogonal.",
+  "n_players_profiled": 16,
+  "jean_claude_wide_cb_fit": 64.85,
+  "top5_Wide_CB_OpenHip": [
+    {
+      "player": "Tyias Browning",
+      "score": 82.25,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Yang Xi (Alex)",
+      "score": 80.8,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Umidjan Yusup",
+      "score": 80.4,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Jaume Grau",
+      "score": 76.25,
+      "quota": "ACLE-Only"
+    },
+    {
+      "player": "Miguel Campos",
+      "score": 74.85,
+      "quota": "ACLE-Only"
+    }
+  ],
+  "top5_Double8_Pivot": [
+    {
+      "player": "Mateus Vital",
+      "score": 84.4,
+      "quota": "Foreign_5"
+    },
+    {
+      "player": "Oscar Melendo",
+      "score": 83.85,
+      "quota": "Foreign_5"
+    },
+    {
+      "player": "Yang Xi (Alex)",
+      "score": 81.25,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Jaume Grau",
+      "score": 78.85,
+      "quota": "ACLE-Only"
+    },
+    {
+      "player": "Liu Zhurun",
+      "score": 77.25,
+      "quota": "Domestic"
+    }
+  ],
+  "top5_Inside10_Pocket": [
+    {
+      "player": "Prince Ampem",
+      "score": 89.1,
+      "quota": "Loan_Cliff"
+    },
+    {
+      "player": "Yang Xi (Alex)",
+      "score": 84.55,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Mateus Vital",
+      "score": 84.4,
+      "quota": "Foreign_5"
+    },
+    {
+      "player": "Gabrielzinho",
+      "score": 84.35,
+      "quota": "Foreign_5?"
+    },
+    {
+      "player": "Oscar Melendo",
+      "score": 83.85,
+      "quota": "Foreign_5"
+    }
+  ],
+  "top5_WingBack_Valve": [
+    {
+      "player": "Yang Xi (Alex)",
+      "score": 82.35,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Umidjan Yusup",
+      "score": 77.1,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Liu Zhurun",
+      "score": 76.75,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Li Shuai",
+      "score": 76.25,
+      "quota": "Domestic"
+    },
+    {
+      "player": "Jaume Grau",
+      "score": 76.15,
+      "quota": "ACLE-Only"
+    }
+  ],
+  "weight_sensitivity_check": {
+    "Wide_CB_OpenHip": {
+      "base_top1": "Tyias Browning",
+      "equal_weight_top1": "Yang Xi (Alex)",
+      "perturbed_top1": "Tyias Browning",
+      "top3_preserved_under_perturbation": true
+    },
+    "Double8_Pivot": {
+      "base_top1": "Mateus Vital",
+      "equal_weight_top1": "Yang Xi (Alex)",
+      "perturbed_top1": "Mateus Vital",
+      "top3_preserved_under_perturbation": true
+    },
+    "Inside10_Pocket": {
+      "base_top1": "Prince Ampem",
+      "equal_weight_top1": "Prince Ampem",
+      "perturbed_top1": "Prince Ampem",
+      "top3_preserved_under_perturbation": false
+    },
+    "WingBack_Valve": {
+      "base_top1": "Yang Xi (Alex)",
+      "equal_weight_top1": "Yang Xi (Alex)",
+      "perturbed_top1": "Yang Xi (Alex)",
+      "top3_preserved_under_perturbation": false
+    }
+  },
+  "quota_decision_summary": {
+    "csl_5_foreign_slots_locked": [
+      "Leonardo",
+      "Mateus Vital",
+      "Oscar Melendo",
+      "Kodjo Jean-Claude"
+    ],
+    "csl_5th_slot_tradeoff": "Prince Ampem (89.10 Inside-10 fit, 8 ACLE goals) vs Gabrielzinho (84.35 Inside-10 fit, returning from ligament injury)",
+    "acle_unlimited_bridge": [
+      "Miguel Campos (CB, 74.85 Wide-CB fit)",
+      "Jaume Grau (Box-8, 78.85 Double-8 Pivot fit)"
+    ]
+  }
+}
