@@ -1,0 +1,276 @@
+{
+  "report_version": "Club_RnD_v2.0",
+  "generated_date": "2026-12-15",
+  "module_01_elasticity": {
+    "module": "01_possession_regime_elasticity",
+    "acle_regime_le55": {
+      "n_matches": 3,
+      "pts": 9,
+      "max_pts": 9,
+      "avg_poss_pct": 51.67,
+      "total_passes": 1480,
+      "total_box_touches": 67,
+      "passes_per_box_touch": 22.09,
+      "total_goals": 13,
+      "passes_per_goal": 113.85,
+      "total_big_chances": 13,
+      "avg_sterility_delta_pp": -2.77
+    },
+    "acle_regime_ge60": {
+      "n_matches": 3,
+      "pts": 1,
+      "max_pts": 9,
+      "avg_poss_pct": 63.0,
+      "total_passes": 1654,
+      "total_box_touches": 60,
+      "passes_per_box_touch": 27.57,
+      "total_goals": 4,
+      "passes_per_goal": 413.5,
+      "total_big_chances": 6,
+      "avg_sterility_delta_pp": 16.1
+    },
+    "korean_midblock_sterility_delta_pp": {
+      "daejeon_md2": 18.6,
+      "pohang_md6": 18.3
+    },
+    "validation_all_9_matches": {
+      "n_samples": 9,
+      "in_sample_slope_xg100p_per_pp": -0.0179,
+      "in_sample_intercept": 0.4237,
+      "in_sample_r2": 0.7595,
+      "loocv_rmse_xg100p": 0.1637,
+      "loocv_mae_xg100p": 0.1434,
+      "bootstrap_95ci_slope": [
+        -0.0236,
+        -0.0072
+      ],
+      "n_bootstrap_valid": 2000
+    },
+    "validation_acle_6_matches": {
+      "n_samples": 6,
+      "in_sample_slope_xg100p_per_pp": -0.0096,
+      "in_sample_intercept": 0.35,
+      "in_sample_r2": 0.3753,
+      "loocv_rmse_xg100p": 0.174,
+      "loocv_mae_xg100p": 0.1623,
+      "bootstrap_95ci_slope": [
+        -0.026,
+        0.006
+      ],
+      "n_bootstrap_valid": 2000
+    },
+    "limitations": [
+      "n=9 in-sample R^2 (0.7595) is heavily leveraged by two domestic CFA Cup blowouts (Guoan 3.90 xG, Suzhou 3.84 xG).",
+      "Restricted to n=6 ACLE matches, R^2 drops to 0.3753 and the bootstrap 95% CI [-0.0260, +0.0060] crosses zero.",
+      "Opponent defensive block height (5-4-1 mid-block vs open transition) confounds raw possession percentage.",
+      "Yuxi altitude (1650m) suppresses second-half sprint recovery independently of possession."
+    ]
+  },
+  "module_02_simulations": {
+    "module": "02_bernoulli_and_acle_mc_simulator",
+    "pohang_bernoulli_20k": {
+      "n_trials": 20000,
+      "pohang_total_npxg": 2.22,
+      "sipg_total_npxg": 0.72,
+      "pohang_win_pct": 75.07,
+      "draw_pct": 17.01,
+      "sipg_win_pct": 7.92,
+      "pohang_3plus_goals_pct": 38.61,
+      "in_sample_shot_brier_score": 0.0789,
+      "top_exact_scorelines_pct": {
+        "2-0": 14.72,
+        "2-1": 11.74,
+        "3-0": 10.71,
+        "1-0": 10.6,
+        "3-1": 9.04,
+        "1-1": 8.91
+      }
+    },
+    "acle_monte_carlo_50k": {
+      "n_trials": 50000,
+      "sipg_top8_qual_pct": 94.42,
+      "sipg_top4_seeded_pct": 11.8,
+      "qual_1W1L_13pts_pct": 99.73,
+      "qual_2D_12pts_pct": 97.7,
+      "qual_2L_10pts_pct": 36.46,
+      "r16_draw_assumption": "Uniform seeded draw: Ranks 1-4 paired uniformly at random against Ranks 5-8.",
+      "r16_seeded_draw_opponent_pct": {
+        "Kashima Antlers": 21.6,
+        "Vissel Kobe": 21.45,
+        "Kashiwa Reysol": 20.39,
+        "Johor Darul Ta'zim": 14.11,
+        "Gamba Osaka": 11.87,
+        "Kyoto Sanga": 5.1,
+        "Jeonbuk Motors": 3.1,
+        "Beijing Guoan": 1.25,
+        "Daejeon Citizen": 0.51,
+        "Cong An Ha Noi": 0.46,
+        "Buriram United": 0.1,
+        "Ratchaburi FC": 0.04,
+        "Pohang Steelers": 0.0
+      },
+      "r16_seeded_draw_sum_pct": 99.98
+    },
+    "limitations": [
+      "Shot-level npxG inputs are event-matched reconstructions calibrated to published totals, not raw optical (x, y) coordinates.",
+      "shot_brier_score (0.0789) is an in-sample metric evaluated on the same 22 reconstructed shots.",
+      "Non-homogeneous Bernoulli assumes conditional shot independence given npxG (ignores rebound clustering).",
+      "Poisson-Elo ACLE simulator uses static pre-winter Elo ratings and fixed 65-pt home advantage; winter transfers/injuries shift true lambdas."
+    ]
+  },
+  "module_03_recruitment_fit": {
+    "module": "03_muscat_3421_fit_matrix",
+    "input_provenance": "Analyst-scored rubric baselines (0-100) anchored to 2026 season percentiles and match roles (not raw Opta composite feeds).",
+    "collinearity_note": "prog_pass_score, open_hip_build, and half_space_carry share ball-progression variance and are not statistically orthogonal.",
+    "n_players_profiled": 16,
+    "jean_claude_wide_cb_fit": 64.85,
+    "top5_Wide_CB_OpenHip": [
+      {
+        "player": "Tyias Browning",
+        "score": 82.25,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Yang Xi (Alex)",
+        "score": 80.8,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Umidjan Yusup",
+        "score": 80.4,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Jaume Grau",
+        "score": 76.25,
+        "quota": "ACLE-Only"
+      },
+      {
+        "player": "Miguel Campos",
+        "score": 74.85,
+        "quota": "ACLE-Only"
+      }
+    ],
+    "top5_Double8_Pivot": [
+      {
+        "player": "Mateus Vital",
+        "score": 84.4,
+        "quota": "Foreign_5"
+      },
+      {
+        "player": "Oscar Melendo",
+        "score": 83.85,
+        "quota": "Foreign_5"
+      },
+      {
+        "player": "Yang Xi (Alex)",
+        "score": 81.25,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Jaume Grau",
+        "score": 78.85,
+        "quota": "ACLE-Only"
+      },
+      {
+        "player": "Liu Zhurun",
+        "score": 77.25,
+        "quota": "Domestic"
+      }
+    ],
+    "top5_Inside10_Pocket": [
+      {
+        "player": "Prince Ampem",
+        "score": 89.1,
+        "quota": "Loan_Cliff"
+      },
+      {
+        "player": "Yang Xi (Alex)",
+        "score": 84.55,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Mateus Vital",
+        "score": 84.4,
+        "quota": "Foreign_5"
+      },
+      {
+        "player": "Gabrielzinho",
+        "score": 84.35,
+        "quota": "Foreign_5?"
+      },
+      {
+        "player": "Oscar Melendo",
+        "score": 83.85,
+        "quota": "Foreign_5"
+      }
+    ],
+    "top5_WingBack_Valve": [
+      {
+        "player": "Yang Xi (Alex)",
+        "score": 82.35,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Umidjan Yusup",
+        "score": 77.1,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Liu Zhurun",
+        "score": 76.75,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Li Shuai",
+        "score": 76.25,
+        "quota": "Domestic"
+      },
+      {
+        "player": "Jaume Grau",
+        "score": 76.15,
+        "quota": "ACLE-Only"
+      }
+    ],
+    "weight_sensitivity_check": {
+      "Wide_CB_OpenHip": {
+        "base_top1": "Tyias Browning",
+        "equal_weight_top1": "Yang Xi (Alex)",
+        "perturbed_top1": "Tyias Browning",
+        "top3_preserved_under_perturbation": true
+      },
+      "Double8_Pivot": {
+        "base_top1": "Mateus Vital",
+        "equal_weight_top1": "Yang Xi (Alex)",
+        "perturbed_top1": "Mateus Vital",
+        "top3_preserved_under_perturbation": true
+      },
+      "Inside10_Pocket": {
+        "base_top1": "Prince Ampem",
+        "equal_weight_top1": "Prince Ampem",
+        "perturbed_top1": "Prince Ampem",
+        "top3_preserved_under_perturbation": false
+      },
+      "WingBack_Valve": {
+        "base_top1": "Yang Xi (Alex)",
+        "equal_weight_top1": "Yang Xi (Alex)",
+        "perturbed_top1": "Yang Xi (Alex)",
+        "top3_preserved_under_perturbation": false
+      }
+    },
+    "quota_decision_summary": {
+      "csl_5_foreign_slots_locked": [
+        "Leonardo",
+        "Mateus Vital",
+        "Oscar Melendo",
+        "Kodjo Jean-Claude"
+      ],
+      "csl_5th_slot_tradeoff": "Prince Ampem (89.10 Inside-10 fit, 8 ACLE goals) vs Gabrielzinho (84.35 Inside-10 fit, returning from ligament injury)",
+      "acle_unlimited_bridge": [
+        "Miguel Campos (CB, 74.85 Wide-CB fit)",
+        "Jaume Grau (Box-8, 78.85 Double-8 Pivot fit)"
+      ]
+    }
+  },
+  "micro_phase_count": 10
+}

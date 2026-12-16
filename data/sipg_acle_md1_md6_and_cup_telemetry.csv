@@ -1,0 +1,10 @@
+match_id,date,competition,fixture,venue,altitude_m,shape,poss_pct,total_passes,acc_passes,own_half_acc_pct,sipg_box_touches,opp_box_touches,shots,sot,big_chances,xg,xga,gf,ga,pts,regime,box_touch_share_pct,sterility_delta_pp,passes_per_box_touch,passes_per_goal,xg_per_shot
+CSL_R19_YUXI,2026-07-17,CSL R19,Yunnan Yukun 2-2 SIPG,Away (1650m),1650,3-4-3,61.0,405,341,58.0,24,22,13,6,0,0.74,2.43,2,2,1,High-Possession Sterility / Altitude,52.17,8.83,16.88,202.5,0.057
+ACLE_MD1_RAT,2026-09-15,ACLE MD1,Ratchaburi FC 4-6 SIPG,Away,10,3-5-2,46.0,438,362,44.5,23,27,13,6,5,2.42,2.74,6,4,3,<=55% Vertical Transition,46.0,0.0,19.04,73.0,0.186
+ACLE_MD2_DAE,2026-10-13,ACLE MD2,SIPG 1-1 Daejeon Citizen,Home,5,5-4-1,64.0,581,494,60.2,15,18,9,5,1,0.43,0.92,1,1,1,>=60% Sterility Trap,45.45,18.55,38.73,581.0,0.048
+ACLE_MD3_CAHN,2026-10-27,ACLE MD3,SIPG 2-3 Cong An Ha Noi,Home,5,5-4-1,65.0,570,489,57.5,30,26,18,4,5,2.11,3.19,2,3,0,>=60% Sterility Trap,53.57,11.43,19.0,285.0,0.117
+ACLE_MD4_NEW,2026-11-03,ACLE MD4,Newcastle Jets 2-4 SIPG,Away,10,3-2-4-1,54.0,510,438,46.8,21,15,14,5,4,1.46,0.72,4,2,3,<=55% Vertical Transition,58.33,-4.33,24.29,127.5,0.104
+CFA_SF_GUOAN,2026-11-20,CFA Cup SF,Beijing Guoan 0-2 SIPG,Away,45,3-4-3 (Asym),54.0,462,393,45.0,43,14,17,9,5,3.9,0.46,2,0,3,<=55% Vertical Transition,75.44,-21.44,10.74,231.0,0.229
+ACLE_MD5_BUR,2026-11-24,ACLE MD5,SIPG 3-1 Buriram United,Home,5,5-4-1,55.0,532,452,48.2,23,16,18,9,4,1.53,0.89,3,1,3,<=55% Vertical Transition,58.97,-3.97,23.13,177.33,0.085
+ACLE_MD6_POH,2026-12-01,ACLE MD6,Pohang Steelers 2-1 SIPG,Away,10,3-4-3 (Flat),60.0,503,425,61.4,15,21,9,2,0,0.72,2.22,1,2,0,>=60% Sterility Trap,41.67,18.33,33.53,503.0,0.08
+CFA_FINAL_YUN,2026-12-06,CFA Cup Final,SIPG 5-1 Yunnan Yukun,Neutral (Suzhou),5,3-4-2-1 (Box),57.0,443,392,39.5,43,16,27,14,7,3.84,0.59,5,1,3,Balanced Box-Midfield (57%),72.88,-15.88,10.3,88.6,0.142
